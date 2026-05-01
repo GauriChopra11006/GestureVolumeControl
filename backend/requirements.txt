@@ -1,0 +1,9 @@
+opencv-python==4.9.0.80
+mediapipe==0.10.11
+pycaw==20240210
+flask==3.0.3
+flask-socketio==5.3.6
+flask-cors==4.0.1
+numpy==1.26.4
+comtypes==1.4.1
+eventlet==0.36.1

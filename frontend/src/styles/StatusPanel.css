@@ -1,0 +1,81 @@
+/* ── Status Panel Card ──────────────────────────────────────── */
+.status-panel-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.status-panel-header {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.status-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.status-row-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.status-row-value {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status-row-value--good    { color: var(--accent-green); }
+.status-row-value--bad     { color: var(--accent-red); }
+.status-row-value--warn    { color: var(--accent-amber); }
+.status-row-value--neutral { color: var(--text-muted); }
+
+/* Gesture guide */
+.gesture-guide {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+
+.gesture-guide-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.gesture-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+}
+
+.gesture-emoji {
+  font-size: 1.1rem;
+  width: 28px;
+  text-align: center;
+}
+
+.gesture-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
